@@ -5,3 +5,9 @@
 To install MongoDB on Linux, go [here](https://docs.mongodb.com/master/administration/install-on-linux/) and choose a guide depending of the Linux distribution you use.
 
 To install MongoDB on Windows, go [here](https://docs.mongodb.com/master/tutorial/install-mongodb-on-windows/).
+
+### Guide for Logstash
+
+To use Logstash, you need to have Java 8 installed.
+Then, install the package from the [official download page](https://www.elastic.co/downloads/logstash).
+Unpack the package. Don't install it into a directory path that contains colon (:) characters.
