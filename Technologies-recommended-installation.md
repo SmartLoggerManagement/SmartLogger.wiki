@@ -16,8 +16,8 @@ Unpack the package. Don't install it into a directory path that contains colon (
 ### Guide for Angular2
 #### Installation
 To install Angular2 on Linux, using these commands : 
-- `$ git clone https://github.com/SmartLoggerManagement/Angular-2-Sample.git`
-- `$ cd Angular-2-Sample`
+- Retrieve a Angular2 projects from sources.
+- `$ cd Angular2_sources_directory.`
 - `$ npm install`
 - `$ npm start`
 
