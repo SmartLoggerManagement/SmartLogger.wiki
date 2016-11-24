@@ -11,3 +11,16 @@ To install MongoDB on Windows, go [here](https://docs.mongodb.com/master/tutoria
 To use Logstash, you need to have Java 8 installed.
 Then, install the package from the [official download page](https://www.elastic.co/downloads/logstash).
 Unpack the package. Don't install it into a directory path that contains colon (:) characters.
+
+
+### Guide for Angular2
+#### Installation
+To install Angular2 on Linux, using these commands : 
+- `$ git clone https://github.com/SmartLoggerManagement/Angular-2-Sample.git`
+- `$ cd Angular-2-Sample`
+- `$ npm install`
+- `$ npm start`
+
+#### Dependencies
+- NodeJs : 4.X.X Or 0.10.X
+- npm    : 3.X.X
