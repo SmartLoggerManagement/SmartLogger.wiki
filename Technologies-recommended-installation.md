@@ -24,3 +24,10 @@ To install Angular2 on Linux, using these commands :
 #### Dependencies
 - NodeJs : 4.X.X Or 0.10.X
 - npm    : 3.X.X
+
+### Guide for Scala
+
+To use Scala, you need to have Java 8 installed.
+Then, install [IntelliJ](https://www.jetbrains.com/idea/download/).
+Use the txt guide in the directory after the unpacking to finalize the installation.
+Install Scala Plugin using the IntelliJ Plugin Manager.
