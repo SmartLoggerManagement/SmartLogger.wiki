@@ -31,3 +31,10 @@ To use Scala, you need to have Java 8 installed.
 Then, install [IntelliJ](https://www.jetbrains.com/idea/download/).
 Use the txt guide in the directory after the unpacking to finalize the installation.
 Install Scala Plugin using the IntelliJ Plugin Manager.
+
+### Guide for Spark
+
+In order to install Spark, you will need Scala in a stand alone version.
+The best way to install it is to follow this [tutorial](https://www.tutorialspoint.com/apache_spark/apache_spark_installation.htm)
+
+
