@@ -37,4 +37,8 @@ Install Scala Plugin using the IntelliJ Plugin Manager.
 In order to install Spark, you will need Scala in a stand alone version.
 The best way to install it is to follow this [tutorial](https://www.tutorialspoint.com/apache_spark/apache_spark_installation.htm)
 
+### Guide for Shinken
+
+To install Shinken, it required to install somes others packages before install Shinken. 
+You can follow this [tutorial](http://shinken.readthedocs.io/en/latest/02_gettingstarted/installations/shinken-installation.html) from the Shinken documentation.
 
