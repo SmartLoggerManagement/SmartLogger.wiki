@@ -42,3 +42,6 @@ The best way to install it is to follow this [tutorial](https://www.tutorialspoi
 To install Shinken, it required to install somes others packages before install Shinken. 
 You can follow this [tutorial](http://shinken.readthedocs.io/en/latest/02_gettingstarted/installations/shinken-installation.html) from the Shinken documentation.
 
+### Guide for Docker
+
+To install Docker, you can follow this [tutorial](https://docs.docker.com/engine/installation/)
