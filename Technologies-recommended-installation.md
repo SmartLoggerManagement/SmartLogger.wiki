@@ -45,3 +45,5 @@ You can follow this [tutorial](http://shinken.readthedocs.io/en/latest/02_gettin
 ### Guide for Docker
 
 To install Docker, you can follow this [tutorial](https://docs.docker.com/engine/installation/)
+
+You can follow this website if you would more informations about Docker : http://spockdock.ml/
